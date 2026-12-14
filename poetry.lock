@@ -510,21 +510,21 @@ colors = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "jedi"
-version = "0.20.1"
+version = "0.20.2"
 description = "An autocompletion tool for Python that can be used for text editors."
 optional = false
 python-versions = ">=3.10"
 files = [
-    {file = "jedi-0.20.1-py2.py3-none-any.whl", hash = "sha256:0fb16d86c4a4c73c37ba518c77419975e30fcc620658a8d14fbb5720cdd34142"},
-    {file = "jedi-0.20.1.tar.gz", hash = "sha256:2f71208c3f9c1bca057c0e90d3f272aba44ace88fc4067d7587e9e069331b7e5"},
+    {file = "jedi-0.20.2-py2.py3-none-any.whl", hash = "sha256:cd9f187fc3e25f7ebe0f512b436369db1f9d8b7c242a0b23159a7c0fd012fb1b"},
+    {file = "jedi-0.20.2.tar.gz", hash = "sha256:51e9459f2384f89b4e5cf3da17f542bfaf83ff33291ff06ef675afdcbf2a8301"},
 ]
 
 [package.dependencies]
 parso = ">=0.8.7,<0.9.0"
 
 [package.extras]
-dev = ["Django", "attrs", "colorama", "docopt", "flake8 (==7.1.2)", "pytest (<9.0.0)", "types-setuptools (==80.9.0.20250529)", "typing-extensions", "zuban (==0.7.0)"]
-docs = ["Jinja2 (==3.1.6)", "MarkupSafe (==3.0.3)", "Pygments (==2.20.0)", "Sphinx (==9.1.0)", "alabaster (==1.0.0)", "babel (==2.18.0)", "certifi (==2026.4.22)", "charset-normalizer (==3.4.7)", "docutils (==0.22.4)", "idna (==3.13)", "imagesize (==2.0.0)", "iniconfig (==2.3.0)", "packaging (==26.2)", "pluggy (==1.6.0)", "pytest (==9.0.3)", "requests (==2.33.1)", "roman-numerals (==4.1.0)", "snowballstemmer (==3.0.1)", "sphinx-rtd-theme (==3.1.0)", "sphinxcontrib-applehelp (==2.0.0)", "sphinxcontrib-devhelp (==2.0.0)", "sphinxcontrib-htmlhelp (==2.1.0)", "sphinxcontrib-jquery (==4.1)", "sphinxcontrib-jsmath (==1.0.1)", "sphinxcontrib-qthelp (==2.0.0)", "sphinxcontrib-serializinghtml (==2.0.0)", "urllib3 (==2.6.3)"]
+dev = ["Django", "attrs", "colorama", "docopt", "flake8 (==7.1.2)", "pytest (<9.0.0)", "types-setuptools (==80.9.0.20250529)", "typing_extensions", "zuban (==0.10.1)"]
+docs = ["Jinja2 (==3.1.6)", "MarkupSafe (==3.0.3)", "Pygments (==2.20.0)", "Sphinx (==9.1.0)", "alabaster (==1.0.0)", "babel (==2.18.0)", "certifi (==2026.4.22)", "charset-normalizer (==3.4.7)", "docutils (==0.22.4)", "idna (==3.13)", "imagesize (==2.0.0)", "iniconfig (==2.3.0)", "packaging (==26.2)", "pluggy (==1.6.0)", "pytest (==9.0.3)", "requests (==2.33.1)", "roman-numerals (==4.1.0)", "snowballstemmer (==3.0.1)", "sphinx_rtd_theme (==3.1.0)", "sphinxcontrib-applehelp (==2.0.0)", "sphinxcontrib-devhelp (==2.0.0)", "sphinxcontrib-htmlhelp (==2.1.0)", "sphinxcontrib-jquery (==4.1)", "sphinxcontrib-jsmath (==1.0.1)", "sphinxcontrib-qthelp (==2.0.0)", "sphinxcontrib-serializinghtml (==2.0.0)", "urllib3 (==2.6.3)"]
 
 [[package]]
 name = "jupyter-client"
@@ -571,75 +571,75 @@ test = ["ipykernel", "pre-commit", "pytest (<9)", "pytest-cov", "pytest-timeout"
 
 [[package]]
 name = "lazy-object-proxy"
-version = "1.13.0"
+version = "1.13.1"
 description = "A fast and thorough lazy object proxy."
 optional = false
 python-versions = ">=3.11"
 files = [
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:9a12c27d18199a2e61609e2d08146f9ffccc081c0998c10f9feb97d243a7f7cf"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:2b7f9f7b383145de190ee1df58e15e9f4a65b8e3eb417a250430e864b978ff92"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5f9f4840dcf082fde897e932a2f54ce8bae394ffd2583393df5f5189f2b3d03a"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:db73d0d1b7140e62847b297d4db04d81cdec1e9645fb422f740f7f05154e1285"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:793478edf7ddc05de8cf9e20287505c06982eefebbab0df9d2383379d16c23a5"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:bbf47d5c1aa84abe590c0606b82e93be127c6be611ee3ab335478bd29fe44fd7"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:3e3c8abad441bdfbf34406e92105acbf09d28d0f8bcf1c12f4e467a2ec2f95da"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-win_amd64.whl", hash = "sha256:32710c3ac4ce4f45c4f0388adb9f1f7e2cab5a4d00a25e0f4e0821d036a5004b"},
-    {file = "lazy_object_proxy-1.13.0-cp311-cp311-win_arm64.whl", hash = "sha256:95abfa861ea4f09ecf17d9d1aa926f5b91217fdf318c07393bffbe7491b205fc"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:087eba19ea5ce02ea9eb1749d8fdcfb229eeeaf13abaebecf00d579d306d1fd9"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:3df6b7db013fbbd00001a43af6b188b545442b4d125b5fddda79366108e02286"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:1bdc617c7b6f58aa5e59f514c7d619d7f60b52b343b77c9149d2fbfefc412f3a"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:47d26b4c5a5ea2d3a1993a1c9509110beb030a2739ca69ebbe516fb04b6842b7"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:e6261a9c38f629c3566ab5caec3909f5c6f3333a711c7e39f6883715aa38c566"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-musllinux_1_2_riscv64.whl", hash = "sha256:337b25ac5b0f5103c72343f74eea438ad3216b0a3cc77a3f6e4ec54c80d0256b"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:faa395d97edfafd3cd0cbd8855473c4673c7e3080fccf31f97a9bcfa7218d7ec"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-win_amd64.whl", hash = "sha256:81437ad7883fe637620bc63a3df3e9974c9a63562e76d7e8a444fe724adccb5c"},
-    {file = "lazy_object_proxy-1.13.0-cp312-cp312-win_arm64.whl", hash = "sha256:da66d53e0c350e6e6876f2dc060b240dc06cc159ca7f279d59fe4ed48aec2ece"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:7edc00d4792dba391667fcc5459b023b55190b9743735e7c1281855851c3d91b"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:4046337019bd862440764930dffc47747a36b2e5d74346f0d404eadf1e3e6fa7"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:903fc3eb8d87ff8fcb0b2f62e7d84e9808712aa085635612d2930b6ee2d8d4f5"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:168e1eb2773a187c40544653346622917152c5f93163effd80dcce848888f01e"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:78a351da00aebe3ef8089f2c74bcaff8e851123419590fb0b86d8241a9ea3fc4"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-musllinux_1_2_riscv64.whl", hash = "sha256:ea9e832c3d9112992eb1f6f16543ef555d2b51ff288c5a16c0741b9a9ca88984"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:65a369a41028bd2ba53dd31da0f6ee97682b70bcf2bf7413cb69ba11c63e4fd4"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-win_amd64.whl", hash = "sha256:54fdf11db2733dfd8dd8177f79d8d9c80dd99a912c0b1a8906412306ad18ade2"},
-    {file = "lazy_object_proxy-1.13.0-cp313-cp313-win_arm64.whl", hash = "sha256:042284eea98fc08b9d347e43b7c258e6c862b4c03d5881d536bc61d48e6be88e"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:62612150e2b67d1cb26c2201d020773e9bab9c596d783d55ada42885a695f749"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:ad7630266b5775463f2a1806165c1d9dff07780cf1bba3c53f311e1d026e8921"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:73f05b09e37b0eb0ca7d6e80e2b0689c49bedac8c5d69667c1ebb9f02a4ed5c7"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:91a725d3c64dfe13d365cf78c469c2a8f95884859379aeca89cb8d2ed291649a"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:e28a75d33378141927c08f3eb291cc98d0a22776670ae330f8347f898cd3b175"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-musllinux_1_2_riscv64.whl", hash = "sha256:a785fe44b61fcbffc0e264fe6b735a909e0b5ef922f0e976e281bbe8477fb47a"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:e321425f76451885c93083ecec0850b64de0f83bb94c113e930e8a0a630e45ab"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-win_amd64.whl", hash = "sha256:0e52094b7fff1f26f4e227b88be3f350817078e4bb79b4c80846fca0d15efae4"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314-win_arm64.whl", hash = "sha256:b2dd1c37d64cf9f3f4a2072971639408989b0803a3b7f05e75c1fe28d1a93c1f"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:348370676ea6d9ed08f9b74545c37e5be4cf009c45b9d50c6aff476fb7fcc7ec"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:dee2fb3326cd81384d2b752c3f6888d7ed9eba2cdbf0583097b5168b8bb4a703"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:2b4c446cbc8e411b116c9ee9b475cb664b8bc5c3d912bcbf1bab5c785fc69a02"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:1e671e0e9f2793759f382a69a3853c8742474bc011865ed3595187340ac5956d"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:a0155084a5dc8ce3e1a3d6e3f2fb4d84d5fc09e66ed84dc0e5f8a2697d421ea0"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-musllinux_1_2_riscv64.whl", hash = "sha256:2d07e0bde2738922a7117fccc1a82514aefbc9c07ee8ff0bb84a1c606dbb5ac8"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:da9f1b8780678af93c4ddba46826166c53a25d8d71133fc818542bf7b481e033"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-win_amd64.whl", hash = "sha256:f21b4711e6744d46a4672497ca2db390cbdb03241d9b1654bbf38dbbc4db2a5e"},
-    {file = "lazy_object_proxy-1.13.0-cp314-cp314t-win_arm64.whl", hash = "sha256:de295ae25e5c1fd712088547f251c4b2976d2f60df28057b6c416e771a99842b"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:14fbc6debdf55fe6a801a6f562456c20056f1d3b0a191f64552ecc4f9bbdcc69"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:e5090a94e1f148b1323031342920ac4416d4702db93317e238724ea5252a0e52"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:89331615366c05e30bf5c0821b4a0536b42117c9e83d2aef03d47c8beebcdf0c"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:90e841c41f8cdd380d38f4e64df824d92e8245ea8798bf6ee7533c941b3c2956"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:956757a130126c1c281c1f3cdb2856cef8ab933edf61bc7931c7947c91866af9"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-musllinux_1_2_riscv64.whl", hash = "sha256:28d3de97c2dba54e2d1da3b3f2aef5c2bfab4a37520bd5ee275f7497914593ff"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:c81002e6284f724cc1cb616951f254bb312b8fecc185de8ee205cd6288d370ad"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-win_amd64.whl", hash = "sha256:ca684bb99c88693f12df2f71d3753bec784810351b9053959ea4c17a453b9269"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315-win_arm64.whl", hash = "sha256:32fcf9849e1a27a1e8a79a8e593860661cc93e81b090283f911d823c8c52b092"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:cedfa35e1d9f2b91599b5f635e36d04c9accb68e10c413cbdb7d02d4327d20fc"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:666d040e5f94c0d8420d5ce3e4e8926c1a51fbb26432a60dc61440c452c9b30c"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c842c320aadf7524b7361df692eea9a1d76ce533e35658188c4d51bc0dd7e85e"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:7fd1cbcf0ac498aad0a3ff4142cc4daf70961017ac895c6b2ed92e8a128d5009"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:1bdad8baf318ca048af58d70fa1274e31e20b0fa073fbe9fd4ad7b32a51a3e61"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-musllinux_1_2_riscv64.whl", hash = "sha256:291263a1647524673146f10192caf27113a32c2e6d169e19c6a257f2876be343"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:dd0c8ce17ec708cc81d541697d3746f2dcd8e45d039078aee980f865f2f5d41b"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-win_amd64.whl", hash = "sha256:68d6e346300c136dd4714a4772e592521beb1c0744c3f18f797854affeca96b5"},
-    {file = "lazy_object_proxy-1.13.0-cp315-cp315t-win_arm64.whl", hash = "sha256:e97aa65f98cc4521f2e366a49dfb6a3c2315dbbf5d84e97d5d1e21b649de72fa"},
-    {file = "lazy_object_proxy-1.13.0.tar.gz", hash = "sha256:ce34046cb021d69c72d05ddb83821ecfd4d2d0a5d43a93c5cd01c9e34779cf14"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:8bb266e175b15c1f7ac63b1127d8602d24fb3a06ab79ce279fa08bd2aa33176f"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:f24644aecd723bdcfe682af5257f69eed98333519a6d1170134f056c5ff1e2d0"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0acd5030765b35377658244884f4e9a1699782bccccf99d451dc9713a7ed9180"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:ebba61763c8444793411b259ad8195046e9bb970ab783c1a4d28034ee1dfcb20"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-musllinux_1_2_aarch64.whl", hash = "sha256:3e0761b8a9d517fa03f1da5c15a7a6df3d5158d7bae1b4977989dcd7ffef5ae0"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-musllinux_1_2_riscv64.whl", hash = "sha256:803cb16a9078137bf027cf634de26c649378865e43ddaea00890d36681eb5754"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-musllinux_1_2_x86_64.whl", hash = "sha256:008ce860b444fbbbb72decf7461be23e4167440cd579b458c57529399378fcfb"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-win_amd64.whl", hash = "sha256:390a48ca447dd804102fd4dce0b3fba887654591c5a4fe2b5ae2c3e5a3d560e9"},
+    {file = "lazy_object_proxy-1.13.1-cp311-cp311-win_arm64.whl", hash = "sha256:0430764a88d9ec2c8a4df2d0a6d4702b67bc53b471e56744f4c5b86a1ae67bde"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-macosx_11_0_arm64.whl", hash = "sha256:69226df402df926c0bc88c8a08b9bdf4e956cf66fb701f74fca403eed14e2f7d"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:15902b6d0f33a0bdd12624f8a77b2af1d31f02d2d480682a4b872b50b2486609"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:d7642b2ba7df88b9df720991c957dfb3ba2b7e7fa99a0bfe33b59a9b4f7f25b8"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:3c127191a92044ff8e1282b630fffccddf4b7cb160d000fecb8161b15871c97b"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-musllinux_1_2_aarch64.whl", hash = "sha256:0532a4fda706d0287f14d81d8aaba20b0fe767a951b2a15e5cbe498cdc724804"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-musllinux_1_2_riscv64.whl", hash = "sha256:5e82757fce22b0fb4c802ea686e6dd15b62e11b8d50be1354885cb3a6986665b"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-musllinux_1_2_x86_64.whl", hash = "sha256:3b1acbff97d1809b68ef6827f4468a317eaa287b5980ce72bd9e8e932fb31bb4"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-win_amd64.whl", hash = "sha256:37da3c778d18e21e94de431ed998fa1f6810cb17ef36256e2781a8ab5015d039"},
+    {file = "lazy_object_proxy-1.13.1-cp312-cp312-win_arm64.whl", hash = "sha256:b2001910642631481d649ed04bcb648bd976b0095d2b9834c5edd29e7b06e590"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-macosx_11_0_arm64.whl", hash = "sha256:b0e1d2ebf6464d41b8eb1cd4d79211513c1c2a7f6dfa2164b4e4bc95dbae8a35"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:0b241b15d7f2ec871f2a4bbf491f6c1ee9bdbf8a79ca2595d33dc6d0b890f6f1"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:422bcd53a4e7208658d6959db3bf13e074730b4a393c19e16e1f51f4ca4b58c2"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:8524b62820f9b6c493d7a5c6dc5cf7a95d3bc15d6818f478b109371d6a80c4a1"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-musllinux_1_2_aarch64.whl", hash = "sha256:12bce4f6622d6a87c88f67de26e6185dc9e04c56d316a9022941e00cfd73a921"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-musllinux_1_2_riscv64.whl", hash = "sha256:d3320178fed690ade83718b773a97b96e24fc9c56c81200a1e174ee18c0cdd98"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-musllinux_1_2_x86_64.whl", hash = "sha256:ebc417f79443b2b90ea95bf685028d6838daf375257fb63e4d39e6fb604f013d"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-win_amd64.whl", hash = "sha256:d86a4d19f74d21c9444aa7f45817a5372a0b8691d91d0f03d0817383455c0368"},
+    {file = "lazy_object_proxy-1.13.1-cp313-cp313-win_arm64.whl", hash = "sha256:6105077964cc81c80c654cebee490e5222c468b15cc8766f09b0fe5b2642ef64"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-macosx_11_0_arm64.whl", hash = "sha256:d488cffb93c8b1dabeb4ae726e7044598049db1524f908eea37f622b48b1d9f2"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:1be78d145188571fb82ad87d4456d653dfe32bf18ea6a7e607bcea630f64b66a"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:55d6c5abe1ec04da9f83550b4f75604897117f272435b77dc6ae56296d78bd6c"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:d65073e23b44a4ee7b5cc4c43c24ea9f6eb033a46c2f79b16b6d44bd46133bda"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-musllinux_1_2_aarch64.whl", hash = "sha256:ca704404a1f96de1423de7ce6f526c6db5792e2ea5887f4ec0ad33805793aba0"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-musllinux_1_2_riscv64.whl", hash = "sha256:f8369a969b13d48000916231c7c6d9c73a3e09ab222f583400c47ada4b3a52f8"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-musllinux_1_2_x86_64.whl", hash = "sha256:41802b4429771ce4adc4b9f43190a429fe98eb9568f265f20c3a9bf8ea906e4d"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-win_amd64.whl", hash = "sha256:2f5507d3642252d46d961156b2b5f51186d2c796458031918c9a2895b9f09996"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314-win_arm64.whl", hash = "sha256:1608a1068cbd51f73e149c5efdbebeb21184d20d27ddbeaf702ac63b716b8b9f"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-macosx_11_0_arm64.whl", hash = "sha256:0e202c015524a922a8a2a9415047b7cc245d52adf9b3a038a5385b4d19e99948"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:8f4f13ffe602fa56a597871a90df23f35d847e3f93479b23db13022ee6fd0224"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:fbba007307787b51b0c28705b6d2c647d932b4f19892a4e8cbb49132dedced86"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:05b35af75d69744214bc866b196e6a091dcbc2e3374e22fd205fd14f39243377"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-musllinux_1_2_aarch64.whl", hash = "sha256:a3cfbd65d4d6260843bce59af781a7f6d6b9c033a0066143644d2d73e3fd1b03"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-musllinux_1_2_riscv64.whl", hash = "sha256:a66a2d851eed1f21440d300d8070d5caa807e91f9ad407f2864ee2245b018f87"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-musllinux_1_2_x86_64.whl", hash = "sha256:4fa457750cbae16b2730a10146edb42b5db14424cec10943b9da837d4ab77c66"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-win_amd64.whl", hash = "sha256:09b6c3127fa205f650b5118949d8e255df46a9dcf039e1046ace1fd22fff8039"},
+    {file = "lazy_object_proxy-1.13.1-cp314-cp314t-win_arm64.whl", hash = "sha256:64e966ad69477053328b180431faf68ee7d9d07e2d77aeec2944117d4a103f7e"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-macosx_11_0_arm64.whl", hash = "sha256:391d4a59311076d647c0a5f7d7ed514645479377dc43cdeaf1cc19bea1c2e3bc"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:fa4d51e2d2dc8bbe021067a0e4923e7dcd438ad4c95e97911316c75237fbf216"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:0d8e528ae09ebb2acc0af3fcdad14325be9e9f96f88b02e7d0b004bc65bf8f20"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:ede31a0aafed484c4cd71e0e10178c1602a92125db8476d6a5157f44963561b6"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-musllinux_1_2_aarch64.whl", hash = "sha256:de2b6dace61516bb1b99fd475c65e98f6055ec0686829535463bfb92070c1dd7"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-musllinux_1_2_riscv64.whl", hash = "sha256:75598d1886613eb9acee75993cae7c2c6225f5e2c17020af9089b6300ec324e5"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-musllinux_1_2_x86_64.whl", hash = "sha256:34f9430e8f5eaf2d45644c06fdc28b16db8917872b43ea8b86a4f71e6f5f8bd5"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-win_amd64.whl", hash = "sha256:ccce67b649a027622762b58cf6da9d7d37cd14bff5efe9d6ca7fc79c1ef3f169"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315-win_arm64.whl", hash = "sha256:3623c1d73c9a78b94ff7c7b8f3f1c25b68f8513d8873c21cdabac5c13e7c8841"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-macosx_11_0_arm64.whl", hash = "sha256:9f719ef39b9b2dcc6b587920773172bcfd48d72f600df18b3ad834d661386daa"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl", hash = "sha256:330e77660eba7ab2ca2ccf00624068b543575eedc4cfd3a674e77cfdb26c7fc8"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:5f6cce361fd88757b8cde918e9a210a1a8ff44cd0d9e9576dce560bee450d9e1"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-manylinux_2_31_riscv64.manylinux_2_39_riscv64.whl", hash = "sha256:cdbe0c33a732bcca15f2f5fecf402c54adbda09070880bd776065a072741dfe9"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-musllinux_1_2_aarch64.whl", hash = "sha256:291fe25137adbfdc0841ce7f041c5d1d3a6444278b8b477cb8669390e2398c41"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-musllinux_1_2_riscv64.whl", hash = "sha256:acf3566a6278809e86f40112c0579b3b3c3447d1830b1a9ebef19cd881ba1a2d"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-musllinux_1_2_x86_64.whl", hash = "sha256:7c2e209548595d4cde6bf7840edd88cb50d5b473c902564ad64b21b26293a81f"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-win_amd64.whl", hash = "sha256:6dbe0242bb409167d35a2b91b15fdf0c06cb66ba529005deb292fe84c75a75a8"},
+    {file = "lazy_object_proxy-1.13.1-cp315-cp315t-win_arm64.whl", hash = "sha256:9359477a317ae7417ee8abe144e817d95bc8b0dd044420ecb609038ee2add003"},
+    {file = "lazy_object_proxy-1.13.1.tar.gz", hash = "sha256:e92e2ab8b239fba9aea66daed97ac2c0c6eeba237329032f1320c0cc2ad12714"},
 ]
 
 [[package]]
@@ -694,17 +694,17 @@ files = [
 
 [[package]]
 name = "parso"
-version = "0.8.7"
+version = "0.8.8"
 description = "A Python Parser"
 optional = false
-python-versions = ">=3.6"
+python-versions = ">=3.10"
 files = [
-    {file = "parso-0.8.7-py2.py3-none-any.whl", hash = "sha256:a8926eb2a1b915486941fdbd31e86a4baf88fe8c210f25f2f35ecec5b574ca1c"},
-    {file = "parso-0.8.7.tar.gz", hash = "sha256:eaaac4c9fdd5e9e8852dc778d2d7405897ec510f2a298071453e5e3a07914bb1"},
+    {file = "parso-0.8.8-py2.py3-none-any.whl", hash = "sha256:240c5454e1bd2bcde472260640c1bd2ca64ca208f9e774296275fe9ee231b98c"},
+    {file = "parso-0.8.8.tar.gz", hash = "sha256:8cc31cc3fce25a75343bfa1bbb4037700fb9f695a6c4c3032b3cc4a53d1b996c"},
 ]
 
 [package.extras]
-qa = ["flake8 (==5.0.4)", "types-setuptools (==67.2.0.1)", "zuban (==0.5.1)"]
+qa = ["flake8 (==7.5.0)", "types-setuptools (==67.2.0.1)", "zuban (==0.5.1)"]
 testing = ["docopt", "pytest"]
 
 [[package]]
@@ -723,13 +723,13 @@ ptyprocess = ">=0.5"
 
 [[package]]
 name = "platformdirs"
-version = "4.14.9"
+version = "4.14.10"
 description = "A small Python package for determining appropriate platform-specific dirs, e.g. a `user data dir`."
 optional = false
 python-versions = ">=3.11"
 files = [
-    {file = "platformdirs-4.14.9-py3-none-any.whl", hash = "sha256:d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"},
-    {file = "platformdirs-4.14.9.tar.gz", hash = "sha256:c6b188e03ffd4dfe1bf8c4bcb47cd94711af244a9852dbff60297bd753684d5d"},
+    {file = "platformdirs-4.14.10-py3-none-any.whl", hash = "sha256:07e98f10d92bf06a67da3ed7c0ddaf972b44d2325294e42e63bf7ac56eb98207"},
+    {file = "platformdirs-4.14.10.tar.gz", hash = "sha256:4c3da89ceb5c706064290a7c1e38bda618f8efeeecb10b738312a35ed6d9e2f0"},
 ]
 
 [[package]]
